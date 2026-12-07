@@ -38,7 +38,7 @@ with open("data/high_earners.csv", mode="w", newline="", encoding="utf-8") as f:
     writer.writerows(high_earners)
 
 # 3. GET /users with timeout=5 and error handling
-base_url = "https://typicode.com"
+base_url = "https://jsonplaceholder.typicode.com/users"
 headers = {"Authorization": f"Bearer {api_key}"} if api_key else {}
 
 try:
